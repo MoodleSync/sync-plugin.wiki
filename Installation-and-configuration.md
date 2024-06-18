@@ -16,7 +16,8 @@ To use the newly added functions and external service, serveral options are need
 * Web services must be enabled "Site administation -> Server -> Overview -> Enable web services".
 * REST-Protocol must be enabled "Site administation -> Server -> Overview -> Enable protocols".
 
-Furthermore to use the newly added external service "Course Sync Extension Service", it needs to be enabled and file uploads are needed to be allowed "Site administration -> Server -> External Services -> Course Sync Extension Service -> Edit". At this point, authorised users could be choosen to be allowed to use the external service.
+Furthermore to use the newly added external service "Course Sync Extension Service", it needs to be enabled and file uploads are needed to be allowed "Site administration -> Server -> External Services -> Course Sync Extension Service -> Edit".
+**Please Note: The external service will be available for every user.**
 
 # Needed permissions
 For general information about the use of the Moodle Web Service API please visit the official Moodle documentation.
